@@ -119,7 +119,7 @@ SentinelAI/
 
 ```bash
 # 1. Clone
-git clone https://github.com/your-team/SentinelAI.git
+git clone https://github.com/yash0238/SentinelAI.git
 cd SentinelAI
 
 # 2. Backend
